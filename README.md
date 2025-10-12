@@ -1,56 +1,56 @@
 # 📈 TradingJournalApp
 
-TradingJournalApp je moderní mobilní aplikace postavená na .NET MAUI, která umožňuje obchodníkům zaznamenávat své obchody, sledovat statistiky a analyzovat vývoj obchodního účtu pomocí přehledných grafů.
+**TradingJournalApp** is a modern mobile application built with **.NET MAUI** that allows traders to record their trades, track statistics, and analyze account performance using clear and interactive charts.
 
-## ✨ Funkce
+## ✨ Features
 
-- ✅ **Zaznamenávání obchodů** – pomocí přehledného formuláře s výběrem směru, confluence, výsledku a dalších údajů.
-- 📅 **Přehled obchodních dnů** – seznam obchodních dnů s celkovým PnL a počtem obchodů.
-- 📊 **Analytická sekce** – win rate, průměrný zisk/ztráta, podíl Long vs. Short, vývoj účtu v čase.
-- 🔍 **Filtrování podle časového období** – aktuální měsíc, rok, nebo vlastní rozsah.
-- 💡 **Editace a mazání obchodů** – jednoduchá úprava záznamů pomocí pop-up oken.
-- 🌙 **Tmavý režim** – moderní UI s tmavým vzhledem a kontrastními prvky.
+- ✅ **Trade Recording** – via a clean and intuitive form with options for direction, confluence, result, and more.  
+- 📅 **Trading Day Overview** – a daily summary showing total PnL and the number of trades.  
+- 📊 **Analytics Section** – win rate, average profit/loss, Long vs. Short ratio, and account growth over time.  
+- 🔍 **Time Range Filtering** – current month, year, or custom date range.  
+- 💡 **Trade Editing and Deletion** – easily modify or remove trades using popup windows.  
+- 🌙 **Dark Mode** – modern UI with a dark theme and contrasting elements.
 
-## 📱 Použité technologie
+## 📱 Technologies Used
 
-- [.NET MAUI](https://learn.microsoft.com/dotnet/maui/) – multiplatformní vývoj pro Android/iOS
-- **SQLite** – lokální ukládání obchodů
-- **MVVM** – architektura oddělující logiku od UI
-- **LiveChartsCore** – grafy s přehledným zobrazením vývoje PnL
+- [.NET MAUI](https://learn.microsoft.com/dotnet/maui/) – cross-platform development for Android/iOS  
+- **SQLite** – local trade storage  
+- **MVVM** – architecture separating business logic from UI  
+- **LiveChartsCore** – data visualization and PnL performance charts
 
-## 🏁 Začínáme
+## 🏁 Getting Started
 
-1. Klonuj repozitář:
+1. Clone the repository:
    ```bash
-   git clone https://github.com/uzivatel/TradingJournalApp.git
+   git clone https://github.com/username/TradingJournalApp.git
    cd TradingJournalApp
    ```
 
-2. Otevři projekt ve Visual Studiu 2022+ s nainstalovaným .NET MAUI workloadem.
+2. Open the project in **Visual Studio 2022+** with the **.NET MAUI workload** installed.
 
-3. Sestav a spusť aplikaci na Android/iOS emulátoru nebo reálném zařízení.
+3. Build and run the app on an Android/iOS emulator or a real device.
 
-## 📂 Struktura projektu
+## 📂 Project Structure
 
 ```
 TradingJournalApp/
 │
-├── Views/                  # .xaml soubory pro jednotlivé obrazovky (Journal, Analytics, Popups)
-├── ViewModels/            # Logika (MVVM) pro zobrazení dat a zpracování událostí
-├── Models/                # Datové modely jako Trade, TradeDay, ...
-├── Data/                  # SQLite repository (TradeRepository.cs)
-├── Resources/             # Styly, barvy, fonty
-├── App.xaml               # Globální styl aplikace
-└── MainPage.xaml          # Navigační taby
+├── Views/                  # .xaml files for each screen (Journal, Analytics, Popups)
+├── ViewModels/             # MVVM logic for data presentation and event handling
+├── Models/                 # Data models such as Trade, TradeDay, etc.
+├── Data/                   # SQLite repository (TradeRepository.cs)
+├── Resources/              # Styles, colors, fonts
+├── App.xaml                # Global app styling
+└── MainPage.xaml           # Navigation tabs
 ```
 
 ## 🛠 TODO
 
-- Export do CSV
-- Cloud sync (např. Firebase)
-- Pokročilá filtrace (dle instrumentu, výsledku, atd.)
+- CSV export  
+- Cloud sync (e.g., Firebase)  
+- Advanced filtering (by instrument, result, etc.)
 
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
-Tomáš Klepač  
-Fakulta aplikovaných věd, Západočeská univerzita v Plzni
+**Tomáš Klepač**  
+Faculty of Applied Sciences, University of West Bohemia (ZČU)
