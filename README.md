@@ -2,6 +2,15 @@
 
 **TradingJournalApp** is a modern mobile application built with **.NET MAUI** that allows traders to record their trades, track statistics, and analyze account performance using clear and interactive charts.
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a52cde5c-98b7-404d-9322-fc5edcda1fc4" width="350" alt="Journal Screen">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/6a4687f6-543a-4010-80be-ac88a425ad74" width="350" alt="Analytics Screen">
+</p>
+
+
+
 ## ✨ Features
 
 - ✅ **Trade Recording** – via a clean and intuitive form with options for direction, confluence, result, and more.  
