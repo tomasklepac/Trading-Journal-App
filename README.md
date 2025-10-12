@@ -1,4 +1,4 @@
-# 📈 TradingJournalApp
+# 📈 Trading Journal App
 
 **TradingJournalApp** is a modern mobile application built with **.NET MAUI** that allows traders to record their trades, track statistics, and analyze account performance using clear and interactive charts.
 
