@@ -13,19 +13,19 @@
 
 ## ✨ Features
 
-- ✅ **Trade Recording** – via a clean and intuitive form with options for direction, confluence, result, and more.  
-- 📅 **Trading Day Overview** – a daily summary showing total PnL and the number of trades.  
-- 📊 **Analytics Section** – win rate, average profit/loss, Long vs. Short ratio, and account growth over time.  
-- 🔍 **Time Range Filtering** – current month, year, or custom date range.  
-- 💡 **Trade Editing and Deletion** – easily modify or remove trades using popup windows.  
-- 🌙 **Dark Mode** – modern UI with a dark theme and contrasting elements.
+- ✅ **Trade Recording** - via a clean and intuitive form with options for direction, confluence, result, and more.  
+- 📅 **Trading Day Overview** - a daily summary showing total PnL and the number of trades.  
+- 📊 **Analytics Section** - win rate, average profit/loss, Long vs. Short ratio, and account growth over time.  
+- 🔍 **Time Range Filtering** - current month, year, or custom date range.  
+- 💡 **Trade Editing and Deletion** - easily modify or remove trades using popup windows.  
+- 🌙 **Dark Mode** - modern UI with a dark theme and contrasting elements.
 
 ## 📱 Technologies Used
 
-- [.NET MAUI](https://learn.microsoft.com/dotnet/maui/) – cross-platform development for Android/iOS  
-- **SQLite** – local trade storage  
-- **MVVM** – architecture separating business logic from UI  
-- **LiveChartsCore** – data visualization and PnL performance charts
+- [.NET MAUI](https://learn.microsoft.com/dotnet/maui/) - cross-platform development for Android/iOS  
+- **SQLite** - local trade storage  
+- **MVVM** - architecture separating business logic from UI  
+- **LiveChartsCore** - data visualization and PnL performance charts
 
 ## 🏁 Getting Started
 
