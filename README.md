@@ -1,4 +1,4 @@
-# 📈 Trading Journal App
+# Trading Journal App
 
 **TradingJournalApp** is a modern mobile application built with **.NET MAUI** that allows traders to record their trades, track statistics, and analyze account performance using clear and interactive charts.
 
@@ -11,23 +11,23 @@
 
 
 
-## ✨ Features
+## Features
 
-- ✅ **Trade Recording** - via a clean and intuitive form with options for direction, confluence, result, and more.  
-- 📅 **Trading Day Overview** - a daily summary showing total PnL and the number of trades.  
-- 📊 **Analytics Section** - win rate, average profit/loss, Long vs. Short ratio, and account growth over time.  
-- 🔍 **Time Range Filtering** - current month, year, or custom date range.  
-- 💡 **Trade Editing and Deletion** - easily modify or remove trades using popup windows.  
-- 🌙 **Dark Mode** - modern UI with a dark theme and contrasting elements.
+- **Trade Recording** - via a clean and intuitive form with options for direction, confluence, result, and more.  
+- **Trading Day Overview** - a daily summary showing total PnL and the number of trades.  
+- **Analytics Section** - win rate, average profit/loss, Long vs. Short ratio, and account growth over time.  
+- **Time Range Filtering** - current month, year, or custom date range.  
+- **Trade Editing and Deletion** - easily modify or remove trades using popup windows.  
+- **Dark Mode** - modern UI with a dark theme and contrasting elements.
 
-## 📱 Technologies Used
+## Technologies Used
 
 - [.NET MAUI](https://learn.microsoft.com/dotnet/maui/) - cross-platform development for Android/iOS  
 - **SQLite** - local trade storage  
 - **MVVM** - architecture separating business logic from UI  
 - **LiveChartsCore** - data visualization and PnL performance charts
 
-## 🏁 Getting Started
+## Getting Started
 
 1. Clone the repository:
    ```bash
@@ -39,7 +39,7 @@
 
 3. Build and run the app on an Android/iOS emulator or a real device.
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 TradingJournalApp/
@@ -53,13 +53,13 @@ TradingJournalApp/
 └── MainPage.xaml           # Navigation tabs
 ```
 
-## 🛠 TODO
+## TODO
 
 - CSV export  
 - Cloud sync (e.g., Firebase)  
 - Advanced filtering (by instrument, result, etc.)
 
-## 👨‍💻 Author
+## Author
 
 **Tomáš Klepač**  
 Faculty of Applied Sciences, University of West Bohemia (ZČU)
